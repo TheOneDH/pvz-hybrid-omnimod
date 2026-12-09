@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "id": "2026-12-09-init",
+  "title": "全能Mod 公告",
+  "content": "在此填写公告正文，支持 **粗体**、列表与换行。\n\n将 enabled 改为 true 并更换一个新的 id 后保存提交，玩家下次进入首页即可自动收到公告。",
+  "linkText": "",
+  "linkUrl": "",
+  "minVersion": "",
+  "maxVersion": "",
+  "expiresAt": "",
+  "showOnce": true
+}
