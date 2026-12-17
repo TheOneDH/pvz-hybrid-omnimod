@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-17T07:20:32Z",
+    "updatedAt":  "2026-12-17T07:54:22Z",
     "mod":  {
                 "version":  "3.0.0",
                 "shareUrl":  "https://pan.quark.cn/s/c696dbb9a6b9",
@@ -8,7 +8,7 @@
                 "fileName":  "mod.quarkonlineupdate-v3.0.0.pmod",
                 "fileSize":  292072,
                 "sha256":  "56d8142355ed2181f0ff22194aa62fa018875ecf17df55a5cfbb9678c46758e4",
-                "notes":  "### v3.0.0 更新公告\n\n鉴于github在国内网络不稳定，不少玩家无法连接，现在将更新方式改为夸克网盘，只需要扫码登陆一次，后续即可在线更新。\n\n- **游戏本体与全能Mod统一改为夸克网盘一键更新**：\n  - **电脑端**：首次使用夸克 APP 扫码登录一次即可永久记住，后续直接一键在线更新。\n  - **手机端（安卓）**：首次点击「打开夸克 APP 一键登录」确认一次即可永久记住，游戏本体与全能Mod共用同一登录态，后续一键在线更新。\n  - 转存后的文件将保留在你的夸克网盘中，不会自动删除。",
+                "notes":  "鉴于github在国内网络不稳定，不少玩家无法连接，现在将更新方式改为夸克网盘，只需要扫码登陆一次，后续即可在线更新。",
                 "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.0"
             },
     "game":  {
