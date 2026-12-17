@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 1
       - name: 同步官方最新游戏包至作者夸克网盘并更新清单
@@ -39,7 +39,7 @@ jobs:
         run: python3 .github/scripts/sync_game_quark.py
       - name: 提交更新后的 quark_update.json
         run: |
-          if git diff --quiet quark_update.json; then
+          if [ -z "$(git status --porcelain quark_update.json)" ]; then
             echo "quark_update.json 无变更，跳过提交"
             exit 0
           fi
