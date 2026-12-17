@@ -1,0 +1,51 @@
+name: 自动同步游戏新版到作者夸克分享
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  repository_dispatch:
+    types: [official-release-check]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 即使当前版本已同步，也强制重新转存并生成新分享链接
+        type: boolean
+        default: false
+      target_version:
+        description: 可选：手动指定要同步的游戏版本号（留空自动读取官方最新版）
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-game-quark
+  cancel-in-progress: false
+
+jobs:
+  sync-game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: 同步官方最新游戏包至作者夸克网盘并更新清单
+        env:
+          QUARK_AUTHOR_COOKIE: ${{ secrets.QUARK_AUTHOR_COOKIE }}
+          FORCE_SYNC: ${{ inputs.force || 'false' }}
+          TARGET_VERSION: ${{ inputs.target_version || '' }}
+        run: python3 .github/scripts/sync_game_quark.py
+      - name: 提交更新后的 quark_update.json
+        run: |
+          if git diff --quiet quark_update.json; then
+            echo "quark_update.json 无变更，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quark_update.json
+          VER=$(python3 -c 'import json; d=json.load(open("quark_update.json", encoding="utf-8")); print(d.get("game",{}).get("latestVersion",""))')
+          git commit -m "chore: auto sync game v${VER} quark share"
+          git push origin HEAD:main
