@@ -426,6 +426,8 @@ def main():
                 hit = quark.find_in_share(pwd_id, pwd, target_ver, plat)
                 if hit and (best is None or (hit[0], hit[1]) > (best[0], best[1])):
                     best = hit
+                    if best[0] >= 14:
+                        break
             except Exception as ex:
                 print(f"  跳过分享 {pwd_id} ({plat}): {ex}")
         if not best:
