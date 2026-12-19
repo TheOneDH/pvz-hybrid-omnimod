@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-18T01:08:19Z",
+    "updatedAt":  "2026-12-19T06:31:31Z",
     "mod":  {
-                "version":  "3.0.1",
-                "shareUrl":  "https://pan.quark.cn/s/27539d156933",
+                "version":  "3.0.2",
+                "shareUrl":  "https://pan.quark.cn/s/24f86bbdeca2",
                 "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.1.pmod",
-                "fileSize":  298775,
-                "sha256":  "a70c9a28cef469fcfc18d60efd6a99fe4e67e4a65cbc4e07faf2c2399a419343",
-                "notes":  "1. 图鉴与选卡新增卡牌排序（默认/伤害/血量/阳光，点击箭头切换降序/升序）\n2. 修复全量 406 株植物的 17 类战术分类误判问题\n3. 修复无尽/生存模式下使用快速SL（F5）可能清档的隐患并增加轮次保护\n4. 优化尸潮关卡与高刷手机下的 Mod 运行性能，大幅降低血条/进度条/护卫扫描开销",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.1"
+                "fileName":  "mod.quarkonlineupdate-v3.0.2.pmod",
+                "fileSize":  298124,
+                "sha256":  "952d92601b62e065e4030a6dd923d2ca80712de4d18c98ba87aa17ea019ad898",
+                "notes":  "1. 修复部分手机切换血量显示样式时可能闪退的问题（延迟切换避开设置回调栈、改用分帧安全刷新、增加画布与 NaN/Infinity 渲染防护），并大幅降低血条模式下的扫描开销\n2. 精简 Mod 设置面板（35 项 / 14 组 → 24 项 / 6 组），移除远程仓库、OAuth/Worker、B 站链接、下载线程等内部与冗余项（原有功能保持默认可用）",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.2"
             },
     "game":  {
                  "shareUrl":  "https://pan.quark.cn/s/110b8e92ab73",
