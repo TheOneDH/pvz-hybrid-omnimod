@@ -1,23 +1,23 @@
 {
-    "schemaVersion":  1,
-    "updatedAt":  "2026-12-19T13:23:31Z",
-    "mod":  {
-                "version":  "3.0.3",
-                "shareUrl":  "https://pan.quark.cn/s/29ef29231163",
-                "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.3.pmod",
-                "fileSize":  299656,
-                "sha256":  "c6cd8124972c376454211336a0b010ad985f15b71a6600b17bb1e681b9fa3912",
-                "notes":  "1. 修复并加固全部 Mod 弹窗关闭机制（首页点赞弹窗、远程公告弹窗及三个更新面板均新增右上角「×」按钮、Esc/返回键关闭，弹窗关闭时当帧立即移除遮罩并确保无条件关闭）\n2. 三个更新面板底部按钮栏改为自动换行（HFlowContainer），防止手机/窄屏下「关闭」按钮被挤出屏幕；支持任意状态一键取消并关闭\n3. 首页点赞与公告弹窗支持点击半透明背景关闭，从更新面板手动打开点赞弹窗时自动置于最顶层防遮挡\n4. 彻底移除 DateTimeOffset.ToUnixTime* 依赖，修复游戏 0.32.1.0 等裁剪运行时下点赞弹窗报 Method not found 且无法关闭的兼容问题",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.3"
-            },
-    "game":  {
-                 "shareUrl":  "https://pan.quark.cn/s/fb598f113b95",
-                 "passcode":  "",
-                 "windowsShareUrl":  "",
-                 "windowsPasscode":  "",
-                 "androidShareUrl":  "",
-                 "androidPasscode":  "",
-                 "latestVersion":  "0.35.0"
-             }
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T14:07:31Z",
+  "mod": {
+    "version": "3.0.4",
+    "shareUrl": "https://pan.quark.cn/s/e91e74a1a938",
+    "passcode": "",
+    "fileName": "mod.quarkonlineupdate-v3.0.4.pmod",
+    "fileSize": 304948,
+    "sha256": "91e56df4d1f369f143c4f0ef72b63f21a4d8bc7606f68a47e401d34cdb29a7d8",
+    "notes": "### v3.0.4 更新内容\n\n- 修复安卓游戏 0.35.0 启用全能 Mod 后，加载快结束时闪退回桌面的问题。\n- 修复电脑版 0.35.0 中戴夫对话点击无响应、点赞弹窗关不掉及反复报错引起的卡顿。单击可继续对话，双击可跳过整段。\n- 适配新版游戏的伤害统计、血条、植物状态、小推车和图鉴等功能，保留对游戏 0.34 的兼容。\n- 改进点赞弹窗、公告和更新面板的关闭按钮，鼠标首次点击「×」也能关闭。\n\n如果旧版闪退或无法点开在线更新，请手动下载并导入新版 .pmod 安装包。无需清除游戏数据。",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.4"
+  },
+  "game": {
+    "shareUrl": "https://pan.quark.cn/s/fb598f113b95",
+    "passcode": "",
+    "windowsShareUrl": "",
+    "windowsPasscode": "",
+    "androidShareUrl": "",
+    "androidPasscode": "",
+    "latestVersion": "0.35.0"
+  }
 }
