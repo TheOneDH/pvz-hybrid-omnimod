@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-19T13:11:38Z",
+    "updatedAt":  "2026-12-19T13:23:31Z",
     "mod":  {
                 "version":  "3.0.3",
-                "shareUrl":  "https://pan.quark.cn/s/92f6c99a8ddc",
+                "shareUrl":  "https://pan.quark.cn/s/29ef29231163",
                 "passcode":  "",
                 "fileName":  "mod.quarkonlineupdate-v3.0.3.pmod",
-                "fileSize":  299660,
-                "sha256":  "7d042f35fc52d0d4468ed1cf37803389b5cd26dfc2b3b372408021d855b9f811",
-                "notes":  "1. 修复并加固全部 Mod 弹窗关闭机制（首页点赞弹窗、远程公告弹窗及三个更新面板均新增右上角「×」按钮、Esc/返回键关闭，弹窗关闭时当帧立即移除遮罩并确保无条件关闭）\n2. 三个更新面板底部按钮栏改为自动换行（HFlowContainer），防止手机/窄屏下「关闭」按钮被挤出屏幕；支持任意状态一键取消并关闭\n3. 首页点赞与公告弹窗支持点击半透明背景关闭，从更新面板手动打开点赞弹窗时自动置于最顶层防遮挡",
+                "fileSize":  299656,
+                "sha256":  "c6cd8124972c376454211336a0b010ad985f15b71a6600b17bb1e681b9fa3912",
+                "notes":  "1. 修复并加固全部 Mod 弹窗关闭机制（首页点赞弹窗、远程公告弹窗及三个更新面板均新增右上角「×」按钮、Esc/返回键关闭，弹窗关闭时当帧立即移除遮罩并确保无条件关闭）\n2. 三个更新面板底部按钮栏改为自动换行（HFlowContainer），防止手机/窄屏下「关闭」按钮被挤出屏幕；支持任意状态一键取消并关闭\n3. 首页点赞与公告弹窗支持点击半透明背景关闭，从更新面板手动打开点赞弹窗时自动置于最顶层防遮挡\n4. 彻底移除 DateTimeOffset.ToUnixTime* 依赖，修复游戏 0.32.1.0 等裁剪运行时下点赞弹窗报 Method not found 且无法关闭的兼容问题",
                 "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.3"
             },
     "game":  {
