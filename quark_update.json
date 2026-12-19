@@ -1,23 +1,23 @@
 {
-    "schemaVersion":  1,
-    "updatedAt":  "2026-12-19T06:31:31Z",
-    "mod":  {
-                "version":  "3.0.2",
-                "shareUrl":  "https://pan.quark.cn/s/24f86bbdeca2",
-                "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.2.pmod",
-                "fileSize":  298124,
-                "sha256":  "952d92601b62e065e4030a6dd923d2ca80712de4d18c98ba87aa17ea019ad898",
-                "notes":  "1. 修复部分手机切换血量显示样式时可能闪退的问题（延迟切换避开设置回调栈、改用分帧安全刷新、增加画布与 NaN/Infinity 渲染防护），并大幅降低血条模式下的扫描开销\n2. 精简 Mod 设置面板（35 项 / 14 组 → 24 项 / 6 组），移除远程仓库、OAuth/Worker、B 站链接、下载线程等内部与冗余项（原有功能保持默认可用）",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.2"
-            },
-    "game":  {
-                 "shareUrl":  "https://pan.quark.cn/s/110b8e92ab73",
-                 "passcode":  "",
-                 "windowsShareUrl":  "",
-                 "windowsPasscode":  "",
-                 "androidShareUrl":  "",
-                 "androidPasscode":  "",
-                 "latestVersion":  "0.34.0"
-             }
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T11:37:21Z",
+  "mod": {
+    "version": "3.0.2",
+    "shareUrl": "https://pan.quark.cn/s/24f86bbdeca2",
+    "passcode": "",
+    "fileName": "mod.quarkonlineupdate-v3.0.2.pmod",
+    "fileSize": 298124,
+    "sha256": "952d92601b62e065e4030a6dd923d2ca80712de4d18c98ba87aa17ea019ad898",
+    "notes": "1. 修复部分手机切换血量显示样式时可能闪退的问题（延迟切换避开设置回调栈、改用分帧安全刷新、增加画布与 NaN/Infinity 渲染防护），并大幅降低血条模式下的扫描开销\n2. 精简 Mod 设置面板（35 项 / 14 组 → 24 项 / 6 组），移除远程仓库、OAuth/Worker、B 站链接、下载线程等内部与冗余项（原有功能保持默认可用）",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.2"
+  },
+  "game": {
+    "shareUrl": "https://pan.quark.cn/s/fb598f113b95",
+    "passcode": "",
+    "windowsShareUrl": "",
+    "windowsPasscode": "",
+    "androidShareUrl": "",
+    "androidPasscode": "",
+    "latestVersion": "0.35.0"
+  }
 }
