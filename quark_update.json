@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:57:26Z",
+  "updatedAt": "2026-12-20T05:08:16Z",
   "mod": {
     "version": "3.0.5",
-    "shareUrl": "https://pan.quark.cn/s/f1f281d4e4df",
+    "shareUrl": "https://pan.quark.cn/s/ab2ea18f7b6e",
     "passcode": "",
     "fileName": "mod.quarkonlineupdate-v3.0.5.pmod",
-    "fileSize": 307149,
-    "sha256": "e0ac080a0af32c074821ff85991fb67a33db80d3f3f7a02dc92c865e8850e490",
+    "fileSize": 307811,
+    "sha256": "3aff0e5bd0cb691aff9478beff507da64975e1bfe2443523739ed4091b666c47",
     "notes": "### v3.0.5 更新内容\n\n- 改进安卓版游戏本体更新。保存 APK 后会核对文件大小和下载列表状态，保存失败时可重试，避免把 0 B 文件误报为保存成功。\n- 游戏没有直接安装权限时，改为引导打开下载目录。重复点击不会反复导出同一份安装包。\n- 修复快捷图鉴漏识别动态冰道的问题，补全冰道预览和消融时间，并区分永久冰道与临时延伸部分。\n- 改善血条、进屋判定的版本兼容性，修复退出游戏时弹窗清理报错的问题。\n\n**安卓玩家更新游戏本体时**，请先点「保存安装包」。当前游戏 0.35.0.0 未声明安装权限，请点「打开下载目录」，用系统文件管理或 MT 管理器找到界面显示的同名 APK，点击覆盖安装。请勿卸载原游戏。",
     "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.5"
   },
