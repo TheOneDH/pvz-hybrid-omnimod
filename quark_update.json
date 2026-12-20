@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:07:31Z",
+  "updatedAt": "2026-12-20T04:57:26Z",
   "mod": {
-    "version": "3.0.4",
-    "shareUrl": "https://pan.quark.cn/s/e91e74a1a938",
+    "version": "3.0.5",
+    "shareUrl": "https://pan.quark.cn/s/f1f281d4e4df",
     "passcode": "",
-    "fileName": "mod.quarkonlineupdate-v3.0.4.pmod",
-    "fileSize": 304948,
-    "sha256": "91e56df4d1f369f143c4f0ef72b63f21a4d8bc7606f68a47e401d34cdb29a7d8",
-    "notes": "### v3.0.4 更新内容\n\n- 修复安卓游戏 0.35.0 启用全能 Mod 后，加载快结束时闪退回桌面的问题。\n- 修复电脑版 0.35.0 中戴夫对话点击无响应、点赞弹窗关不掉及反复报错引起的卡顿。单击可继续对话，双击可跳过整段。\n- 适配新版游戏的伤害统计、血条、植物状态、小推车和图鉴等功能，保留对游戏 0.34 的兼容。\n- 改进点赞弹窗、公告和更新面板的关闭按钮，鼠标首次点击「×」也能关闭。\n\n如果旧版闪退或无法点开在线更新，请手动下载并导入新版 .pmod 安装包。无需清除游戏数据。",
-    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.4"
+    "fileName": "mod.quarkonlineupdate-v3.0.5.pmod",
+    "fileSize": 307149,
+    "sha256": "e0ac080a0af32c074821ff85991fb67a33db80d3f3f7a02dc92c865e8850e490",
+    "notes": "### v3.0.5 更新内容\n\n- 改进安卓版游戏本体更新。保存 APK 后会核对文件大小和下载列表状态，保存失败时可重试，避免把 0 B 文件误报为保存成功。\n- 游戏没有直接安装权限时，改为引导打开下载目录。重复点击不会反复导出同一份安装包。\n- 修复快捷图鉴漏识别动态冰道的问题，补全冰道预览和消融时间，并区分永久冰道与临时延伸部分。\n- 改善血条、进屋判定的版本兼容性，修复退出游戏时弹窗清理报错的问题。\n\n**安卓玩家更新游戏本体时**，请先点「保存安装包」。当前游戏 0.35.0.0 未声明安装权限，请点「打开下载目录」，用系统文件管理或 MT 管理器找到界面显示的同名 APK，点击覆盖安装。请勿卸载原游戏。",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.5"
   },
   "game": {
     "shareUrl": "https://pan.quark.cn/s/fb598f113b95",
