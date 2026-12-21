@@ -1,23 +1,23 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:08:16Z",
-  "mod": {
-    "version": "3.0.5",
-    "shareUrl": "https://pan.quark.cn/s/ab2ea18f7b6e",
-    "passcode": "",
-    "fileName": "mod.quarkonlineupdate-v3.0.5.pmod",
-    "fileSize": 307811,
-    "sha256": "3aff0e5bd0cb691aff9478beff507da64975e1bfe2443523739ed4091b666c47",
-    "notes": "### v3.0.5 更新内容\n\n- 改进安卓版游戏本体更新。保存 APK 后会核对文件大小和下载列表状态，保存失败时可重试，避免把 0 B 文件误报为保存成功。\n- 游戏没有直接安装权限时，改为引导打开下载目录。重复点击不会反复导出同一份安装包。\n- 修复快捷图鉴漏识别动态冰道的问题，补全冰道预览和消融时间，并区分永久冰道与临时延伸部分。\n- 改善血条、进屋判定的版本兼容性，修复退出游戏时弹窗清理报错的问题。\n\n**安卓玩家更新游戏本体时**，请先点「保存安装包」。当前游戏 0.35.0.0 未声明安装权限，请点「打开下载目录」，用系统文件管理或 MT 管理器找到界面显示的同名 APK，点击覆盖安装。请勿卸载原游戏。",
-    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.5"
-  },
-  "game": {
-    "shareUrl": "https://pan.quark.cn/s/fb598f113b95",
-    "passcode": "",
-    "windowsShareUrl": "",
-    "windowsPasscode": "",
-    "androidShareUrl": "",
-    "androidPasscode": "",
-    "latestVersion": "0.35.0"
-  }
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-21T02:43:24Z",
+    "mod":  {
+                "version":  "3.0.6",
+                "shareUrl":  "https://pan.quark.cn/s/86787fdf3dda",
+                "passcode":  "",
+                "fileName":  "mod.quarkonlineupdate-v3.0.6.pmod",
+                "fileSize":  306332,
+                "sha256":  "fe15290d917d6e66fe9707161f9144b614584ecdb52aecea457836e54fca5b86",
+                "notes":  "### v3.0.6 更新内容\n\n- 适配游戏 0.35 新版优化选关视图（冒险模式 / IZM2）：进入模式自动展开上次游玩的章节网格，点击「↑ 收起网格」返回列表时自动定位到对应章节行。\n- 修复未展开章节直接从横向列表点进关卡（含最新章节）或「下一关」跨章时未记录上次章节的问题。\n- 保留对游戏 0.34 及关闭优化选关时的原有直达体验。",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.6"
+            },
+    "game":  {
+                 "shareUrl":  "https://pan.quark.cn/s/fb598f113b95",
+                 "passcode":  "",
+                 "windowsShareUrl":  "",
+                 "windowsPasscode":  "",
+                 "androidShareUrl":  "",
+                 "androidPasscode":  "",
+                 "latestVersion":  "0.35.0"
+             }
 }
