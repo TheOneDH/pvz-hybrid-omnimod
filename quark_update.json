@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:21:57Z",
+  "updatedAt": "2026-12-22T01:41:15Z",
   "mod": {
-    "version": "3.0.7",
-    "shareUrl": "https://pan.quark.cn/s/2778a1243eb1",
+    "version": "3.0.8",
+    "shareUrl": "https://pan.quark.cn/s/ea7e4a5c5886",
     "passcode": "",
-    "fileName": "mod.quarkonlineupdate-v3.0.7.pmod",
-    "fileSize": 310377,
-    "sha256": "cfc47110c0d823e2281972a6d25b700ba9a90b7bb8a2bf876106bb1310c72d4c",
-    "notes": "### v3.0.7 更新内容\n\n- 修复手机布局或开启「卡牌UI前置」后，左上角植物框一直遮挡第一排植物和僵尸的问题。\n- 点击卡槽或传送带时临时置顶，连续切换植物时保持置顶。点击场地、拖出卡槽松手或右键取消后恢复。\n- 想沿用游戏原有的显示方式，可在全能 Mod 设置的「画面舒适」中关闭「点击左上角植物选择框时置顶」。",
-    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.7"
+    "fileName": "mod.quarkonlineupdate-v3.0.8.pmod",
+    "fileSize": 310373,
+    "sha256": "898476d8a698b461418986b843c28eb28fcfc860d0b5ef772728b24385e9bda8",
+    "notes": "### v3.0.8 更新内容\n\n- 修复拖动公告时误选文字、出现蓝色高亮的问题。\n- 手机端和电脑端均关闭公告正文的文字选择，保留手指滑动和鼠标滚轮滚动。适用于全能 Mod 公告、全能 Mod 更新说明和其他 Mod 的更新说明。",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.8"
   },
   "game": {
     "shareUrl": "https://pan.quark.cn/s/fb598f113b95",
