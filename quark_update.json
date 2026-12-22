@@ -1,23 +1,23 @@
 {
-    "schemaVersion":  1,
-    "updatedAt":  "2026-12-21T02:43:24Z",
-    "mod":  {
-                "version":  "3.0.6",
-                "shareUrl":  "https://pan.quark.cn/s/86787fdf3dda",
-                "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.6.pmod",
-                "fileSize":  306332,
-                "sha256":  "fe15290d917d6e66fe9707161f9144b614584ecdb52aecea457836e54fca5b86",
-                "notes":  "### v3.0.6 更新内容\n\n- 适配游戏 0.35 新版优化选关视图（冒险模式 / IZM2）：进入模式自动展开上次游玩的章节网格，点击「↑ 收起网格」返回列表时自动定位到对应章节行。\n- 修复未展开章节直接从横向列表点进关卡（含最新章节）或「下一关」跨章时未记录上次章节的问题。\n- 保留对游戏 0.34 及关闭优化选关时的原有直达体验。",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.6"
-            },
-    "game":  {
-                 "shareUrl":  "https://pan.quark.cn/s/fb598f113b95",
-                 "passcode":  "",
-                 "windowsShareUrl":  "",
-                 "windowsPasscode":  "",
-                 "androidShareUrl":  "",
-                 "androidPasscode":  "",
-                 "latestVersion":  "0.35.0"
-             }
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T01:21:57Z",
+  "mod": {
+    "version": "3.0.7",
+    "shareUrl": "https://pan.quark.cn/s/2778a1243eb1",
+    "passcode": "",
+    "fileName": "mod.quarkonlineupdate-v3.0.7.pmod",
+    "fileSize": 310377,
+    "sha256": "cfc47110c0d823e2281972a6d25b700ba9a90b7bb8a2bf876106bb1310c72d4c",
+    "notes": "### v3.0.7 更新内容\n\n- 修复手机布局或开启「卡牌UI前置」后，左上角植物框一直遮挡第一排植物和僵尸的问题。\n- 点击卡槽或传送带时临时置顶，连续切换植物时保持置顶。点击场地、拖出卡槽松手或右键取消后恢复。\n- 想沿用游戏原有的显示方式，可在全能 Mod 设置的「画面舒适」中关闭「点击左上角植物选择框时置顶」。",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.7"
+  },
+  "game": {
+    "shareUrl": "https://pan.quark.cn/s/fb598f113b95",
+    "passcode": "",
+    "windowsShareUrl": "",
+    "windowsPasscode": "",
+    "androidShareUrl": "",
+    "androidPasscode": "",
+    "latestVersion": "0.35.0"
+  }
 }
