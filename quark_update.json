@@ -1,23 +1,23 @@
 {
-    "schemaVersion":  1,
-    "updatedAt":  "2026-12-23T02:51:07Z",
-    "mod":  {
-                "version":  "3.0.9",
-                "shareUrl":  "https://pan.quark.cn/s/4889116954f4",
-                "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.9.pmod",
-                "fileSize":  307805,
-                "sha256":  "7de5c9595f7e032fcf3010efa48d088aad71f4e5c54c94240138a7c47b60a216",
-                "notes":  "### v3.0.9 更新内容\n\n- 战斗右上角加速按钮恢复为原版勾选框样式，保留原版「加速」外观，并在下方纵向排列自定义倍速勾选框。\n- 新增自定义倍速数量与倍率：在 Mod 设置「战斗与关卡 → 自定义倍速列表」中用空格分隔填写倍率（默认 `3 5`，支持 `0.25~20` 含小数倍率，最多 8 个；留空则仅保留原版加速），修改后局内即时生效。",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.9"
-            },
-    "game":  {
-                 "shareUrl":  "https://pan.quark.cn/s/fb598f113b95",
-                 "passcode":  "",
-                 "windowsShareUrl":  "",
-                 "windowsPasscode":  "",
-                 "androidShareUrl":  "",
-                 "androidPasscode":  "",
-                 "latestVersion":  "0.35.0"
-             }
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23T03:40:31Z",
+  "mod": {
+    "version": "3.0.9",
+    "shareUrl": "https://pan.quark.cn/s/4889116954f4",
+    "passcode": "",
+    "fileName": "mod.quarkonlineupdate-v3.0.9.pmod",
+    "fileSize": 307805,
+    "sha256": "7de5c9595f7e032fcf3010efa48d088aad71f4e5c54c94240138a7c47b60a216",
+    "notes": "### v3.0.9 更新内容\n\n- 战斗右上角加速按钮恢复为原版勾选框样式，保留原版「加速」外观，并在下方纵向排列自定义倍速勾选框。\n- 新增自定义倍速数量与倍率：在 Mod 设置「战斗与关卡 → 自定义倍速列表」中用空格分隔填写倍率（默认 `3 5`，支持 `0.25~20` 含小数倍率，最多 8 个；留空则仅保留原版加速），修改后局内即时生效。",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.9"
+  },
+  "game": {
+    "shareUrl": "https://pan.quark.cn/s/2f21e47646fa",
+    "passcode": "",
+    "windowsShareUrl": "",
+    "windowsPasscode": "",
+    "androidShareUrl": "",
+    "androidPasscode": "",
+    "latestVersion": "0.35.0"
+  }
 }
