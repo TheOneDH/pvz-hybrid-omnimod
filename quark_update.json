@@ -1,23 +1,23 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-23T03:40:31Z",
-  "mod": {
-    "version": "3.0.9",
-    "shareUrl": "https://pan.quark.cn/s/4889116954f4",
-    "passcode": "",
-    "fileName": "mod.quarkonlineupdate-v3.0.9.pmod",
-    "fileSize": 307805,
-    "sha256": "7de5c9595f7e032fcf3010efa48d088aad71f4e5c54c94240138a7c47b60a216",
-    "notes": "### v3.0.9 更新内容\n\n- 战斗右上角加速按钮恢复为原版勾选框样式，保留原版「加速」外观，并在下方纵向排列自定义倍速勾选框。\n- 新增自定义倍速数量与倍率：在 Mod 设置「战斗与关卡 → 自定义倍速列表」中用空格分隔填写倍率（默认 `3 5`，支持 `0.25~20` 含小数倍率，最多 8 个；留空则仅保留原版加速），修改后局内即时生效。",
-    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.9"
-  },
-  "game": {
-    "shareUrl": "https://pan.quark.cn/s/2f21e47646fa",
-    "passcode": "",
-    "windowsShareUrl": "",
-    "windowsPasscode": "",
-    "androidShareUrl": "",
-    "androidPasscode": "",
-    "latestVersion": "0.35.0"
-  }
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-24T01:14:09Z",
+    "mod":  {
+                "version":  "3.0.10",
+                "shareUrl":  "https://pan.quark.cn/s/98b6ece5eb75",
+                "passcode":  "",
+                "fileName":  "mod.quarkonlineupdate-v3.0.10.pmod",
+                "fileSize":  313392,
+                "sha256":  "7a2889a3b1ab45541164627dba6e44f5149e830d26379103e628ae7175454295",
+                "notes":  "### v3.0.10 更新内容\n\n- 新增「自定义自动收集阳光」功能：在 Mod 设置「战斗与关卡」中开启后，可单独开关自动收集 普通阳光（含我是僵尸模式己方脑子阳光）、毁灭阳光（毁灭向日葵）、寒冰阳光（寒冰向日葵）、辣椒阳光（辣椒阳光菇）、魔法阳光（魔法向日葵），自动跳过敌方阵营阳光与联机模式，局内即时生效。",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.10"
+            },
+    "game":  {
+                 "shareUrl":  "https://pan.quark.cn/s/2f21e47646fa",
+                 "passcode":  "",
+                 "windowsShareUrl":  "",
+                 "windowsPasscode":  "",
+                 "androidShareUrl":  "",
+                 "androidPasscode":  "",
+                 "latestVersion":  "0.35.0"
+             }
 }
