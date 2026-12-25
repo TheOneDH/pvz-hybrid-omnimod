@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-24T01:14:09Z",
+    "updatedAt":  "2026-12-25T01:44:25Z",
     "mod":  {
-                "version":  "3.0.10",
-                "shareUrl":  "https://pan.quark.cn/s/98b6ece5eb75",
+                "version":  "3.0.11",
+                "shareUrl":  "https://pan.quark.cn/s/ebf06a7a3aa7",
                 "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.10.pmod",
-                "fileSize":  313392,
-                "sha256":  "7a2889a3b1ab45541164627dba6e44f5149e830d26379103e628ae7175454295",
-                "notes":  "### v3.0.10 更新内容\n\n- 新增「自定义自动收集阳光」功能：在 Mod 设置「战斗与关卡」中开启后，可单独开关自动收集 普通阳光（含我是僵尸模式己方脑子阳光）、毁灭阳光（毁灭向日葵）、寒冰阳光（寒冰向日葵）、辣椒阳光（辣椒阳光菇）、魔法阳光（魔法向日葵），自动跳过敌方阵营阳光与联机模式，局内即时生效。",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.10"
+                "fileName":  "mod.quarkonlineupdate-v3.0.11.pmod",
+                "fileSize":  318181,
+                "sha256":  "4643ec2f815b6d31d784776b748d7cdd496ddda5d8944b3ba03ced1972b53660",
+                "notes":  "### v3.0.11 更新内容\n\n- 新增「游戏本体后台下载」：更新游戏本体时可点击「后台下载」（或直接关闭窗口转入后台），下载期间可正常进关游玩，主菜单左下角将实时显示「后台下载中 XX%」与「下载就绪」，随时点开即可查看进度或直接重启安装 / 保存安装包。\n- 新增「全能 Mod 后台静默预下载」：已登录过夸克网盘的玩家启动游戏并检测到新版本时，会自动在后台完成转存、下载与校验；点击左下角「点此一键更新」即可免等待直接安装并重启生效。",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.11"
             },
     "game":  {
                  "shareUrl":  "https://pan.quark.cn/s/2f21e47646fa",
