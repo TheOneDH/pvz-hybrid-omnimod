@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-26T06:40:05Z",
+    "updatedAt":  "2026-12-26T17:01:12Z",
     "mod":  {
-                "version":  "3.0.12",
-                "shareUrl":  "https://pan.quark.cn/s/a1fbe0e2b256",
+                "version":  "3.0.13",
+                "shareUrl":  "https://pan.quark.cn/s/bc96a5fdc2d3",
                 "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.12.pmod",
-                "fileSize":  322607,
-                "sha256":  "52f7a88280a2a6e73356667db9fa85d6cb2abd6488325f4cf1eda804ebbdfc87",
-                "notes":  "### v3.0.12 更新内容\n\n- 新增「每日挑战直达上次游玩月份」功能：从每日挑战进入关卡时按存档自动记录游玩年月与日期；在每日挑战日历标题栏新增「直达 YYYY/MM」按钮，点击即可一键切换回上次游玩月份并自动加载该月关卡与进度，跳转后还可一键「回到本月」。",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.12"
+                "fileName":  "mod.quarkonlineupdate-v3.0.13.pmod",
+                "fileSize":  322620,
+                "sha256":  "466462bcfe9fe8f7151c369d237344021ef1102fffaed9ca599b30030969bc26",
+                "notes":  "### v3.0.13 更新内容\n\n- 首页 GitHub 点赞引导弹窗的免打扰冷却时长由一周（7 天）调整为半个月（15 天），按钮文案同步更新为「半个月内不再提示」。",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.13"
             },
     "game":  {
                  "shareUrl":  "https://pan.quark.cn/s/2f21e47646fa",
