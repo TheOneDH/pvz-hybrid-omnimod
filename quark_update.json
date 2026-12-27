@@ -1,23 +1,23 @@
 {
-    "schemaVersion":  1,
-    "updatedAt":  "2026-12-26T17:01:12Z",
-    "mod":  {
-                "version":  "3.0.13",
-                "shareUrl":  "https://pan.quark.cn/s/bc96a5fdc2d3",
-                "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.13.pmod",
-                "fileSize":  322620,
-                "sha256":  "466462bcfe9fe8f7151c369d237344021ef1102fffaed9ca599b30030969bc26",
-                "notes":  "### v3.0.13 更新内容\n\n- 首页 GitHub 点赞引导弹窗的免打扰冷却时长由一周（7 天）调整为半个月（15 天），按钮文案同步更新为「半个月内不再提示」。",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.13"
-            },
-    "game":  {
-                 "shareUrl":  "https://pan.quark.cn/s/2f21e47646fa",
-                 "passcode":  "",
-                 "windowsShareUrl":  "",
-                 "windowsPasscode":  "",
-                 "androidShareUrl":  "",
-                 "androidPasscode":  "",
-                 "latestVersion":  "0.35.0"
-             }
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27T08:54:16Z",
+  "mod": {
+    "version": "3.0.13",
+    "shareUrl": "https://pan.quark.cn/s/bc96a5fdc2d3",
+    "passcode": "",
+    "fileName": "mod.quarkonlineupdate-v3.0.13.pmod",
+    "fileSize": 322620,
+    "sha256": "466462bcfe9fe8f7151c369d237344021ef1102fffaed9ca599b30030969bc26",
+    "notes": "### v3.0.13 更新内容\n\n- 首页 GitHub 点赞引导弹窗的免打扰冷却时长由一周（7 天）调整为半个月（15 天），按钮文案同步更新为「半个月内不再提示」。",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.13"
+  },
+  "game": {
+    "shareUrl": "https://pan.quark.cn/s/0d53efe7bf53",
+    "passcode": "",
+    "windowsShareUrl": "",
+    "windowsPasscode": "",
+    "androidShareUrl": "",
+    "androidPasscode": "",
+    "latestVersion": "0.35.1"
+  }
 }
