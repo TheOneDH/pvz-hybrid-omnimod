@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-27T14:24:53Z",
+    "updatedAt":  "2026-12-27T14:30:06Z",
     "mod":  {
-                "version":  "3.0.14",
-                "shareUrl":  "https://pan.quark.cn/s/1ec363c34350",
+                "version":  "3.0.13",
+                "shareUrl":  "https://pan.quark.cn/s/bc96a5fdc2d3",
                 "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.14.pmod",
-                "fileSize":  172269,
-                "sha256":  "dbf2f2fc6d3279040d422406842cc1fd28f670cbcbe1d3453a3ac333c3f5c903",
-                "notes":  "### v3.0.14 更新内容\n\n- 适配植物大战僵尸杂交版 0.35.1：按新版宿主程序集预检规则移除受限网络与安装更新调用，完整保留全部 17 项局内与界面实用功能，解决 0.35.1 启动停用报错。\n- 适配 0.35.1 图鉴内部数据结构变更，确保图鉴植物搜索、17 类战术筛选与排序在 0.34 / 0.35.0 / 0.35.1 均正常工作。",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.14"
+                "fileName":  "mod.quarkonlineupdate-v3.0.13.pmod",
+                "fileSize":  322620,
+                "sha256":  "466462bcfe9fe8f7151c369d237344021ef1102fffaed9ca599b30030969bc26",
+                "notes":  "### v3.0.13 更新内容\n\n- 首页 GitHub 点赞引导弹窗的免打扰冷却时长由一周（7 天）调整为半个月（15 天），按钮文案同步更新为「半个月内不再提示」。",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.13"
             },
     "game":  {
                  "shareUrl":  "https://pan.quark.cn/s/0d53efe7bf53",
