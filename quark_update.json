@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:05:14Z",
+  "updatedAt": "2026-12-28T02:23:34Z",
   "mod": {
-    "version": "3.0.15",
-    "shareUrl": "https://pan.quark.cn/s/9c54272b3b8c",
+    "version": "3.0.14",
+    "shareUrl": "https://pan.quark.cn/s/dabf4ac10e85",
     "passcode": "",
-    "fileName": "mod.quarkonlineupdate-v3.0.15.pmod",
-    "fileSize": 326483,
-    "sha256": "428599c695699205c58eda2b3b953773b58857b5a8002453b0f0c404ab7abbdc",
+    "fileName": "mod.quarkonlineupdate-v3.0.14.pmod",
+    "fileSize": 326481,
+    "sha256": "512b3f94e58d94e9321d3e687d8b82f55ddfbf45b6102279d827cef2afbf38a4",
     "notes": "- 适配植物大战僵尸杂交版 0.35.1，恢复游戏内在线更新入口和全能 Mod 更新安装。",
-    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.15"
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.14"
   },
   "game": {
     "shareUrl": "https://pan.quark.cn/s/0d53efe7bf53",
