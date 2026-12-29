@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:23:34Z",
+  "updatedAt": "2026-12-29T01:19:02Z",
   "mod": {
-    "version": "3.0.14",
-    "shareUrl": "https://pan.quark.cn/s/dabf4ac10e85",
+    "version": "3.0.15",
+    "shareUrl": "https://pan.quark.cn/s/909a11ce63c1",
     "passcode": "",
-    "fileName": "mod.quarkonlineupdate-v3.0.14.pmod",
-    "fileSize": 326481,
-    "sha256": "512b3f94e58d94e9321d3e687d8b82f55ddfbf45b6102279d827cef2afbf38a4",
-    "notes": "- 适配植物大战僵尸杂交版 0.35.1，恢复游戏内在线更新入口和全能 Mod 更新安装。",
-    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.14"
+    "fileName": "mod.quarkonlineupdate-v3.0.15.pmod",
+    "fileSize": 327403,
+    "sha256": "7c4cabf06bfeb187b52a10fd4f003a299ef76ef0338e2ecf699bffbf5e8409b8",
+    "notes": "## 全能 Mod 更新公告\n\n### 🌱 卡槽置顶优化\n- 原「点击卡槽置顶」改为「鼠标悬停卡槽置顶」，无需点击即可查看被遮挡的卡牌。\n- 鼠标移出卡槽后自动取消置顶。\n- 选取植物或拿起铲子后，使用或取消前卡槽不再置顶，避免遮挡第一行植物。\n\n### 🔧 问题修复\n- 修复第一行咖啡豆类植物因选卡优先级过高而无法铲除的问题。\n- 保留正常选卡功能，避免误铲下层植物。\n\n可在「全能 Mod 设置 → 画面舒适 → 鼠标悬停卡槽时置顶」中开关此功能，默认开启。",
+    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.15"
   },
   "game": {
     "shareUrl": "https://pan.quark.cn/s/0d53efe7bf53",
