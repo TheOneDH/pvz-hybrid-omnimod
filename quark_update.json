@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-29T16:16:29Z",
+    "updatedAt":  "2026-12-30T16:16:39Z",
     "mod":  {
-                "version":  "3.0.16",
-                "shareUrl":  "https://pan.quark.cn/s/08001809debb",
+                "version":  "3.0.17",
+                "shareUrl":  "https://pan.quark.cn/s/e5713ff1f7c9",
                 "passcode":  "",
-                "fileName":  "mod.quarkonlineupdate-v3.0.16.pmod",
-                "fileSize":  331445,
-                "sha256":  "fe9ec99f30747a4aa3975f76b1976f247fd0e2544c3529681f4e78827f75dbdd",
-                "notes":  "### v3.0.16 更新内容\n\n- 重构每日挑战选关界面：改为植物大战僵尸木板与羊皮纸风格的高密度分页网格，自动汇总全部月份关卡并按时间从「第 1 关」起严格 +1 连续编号（电脑端每页 56 关、手机端每页 35 关）。\n- 清晰区分关卡状态：草地绿（带 ✓）为已通关、暖米黄为未通关、金色边框标注上次游玩关卡，单击任意关卡即可直接打开并自动选中对应挑战卡；顶部支持一键定位「上次」及随时切换回原版「日历」查看月度奖励。",
-                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.16"
+                "fileName":  "mod.quarkonlineupdate-v3.0.17.pmod",
+                "fileSize":  331803,
+                "sha256":  "a19e8959ccb3148ca3bfeb91c1c98711a1fc1fbb7b54e841f4d4398002e1eead",
+                "notes":  "### v3.0.17 更新内容\n\n- 进一步精简每日挑战选关界面：移除顶部「上次」按钮，界面更简洁清爽。\n- 新增打完自动返回选关：单人完成或退出每日挑战返回主菜单时，自动重新打开每日挑战选关界面并刷新最新通关状态。\n- 新增页码记忆：按存档自动记住上次停留或游玩的关卡所在页，下次打开或打完返回时自动定位回该页。",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.17"
             },
     "game":  {
                  "shareUrl":  "https://pan.quark.cn/s/0d53efe7bf53",
