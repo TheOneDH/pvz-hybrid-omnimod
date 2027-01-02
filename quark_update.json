@@ -1,23 +1,23 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:26:09Z",
-  "mod": {
-    "version": "3.0.17",
-    "shareUrl": "https://pan.quark.cn/s/e5713ff1f7c9",
-    "passcode": "",
-    "fileName": "mod.quarkonlineupdate-v3.0.17.pmod",
-    "fileSize": 331803,
-    "sha256": "a19e8959ccb3148ca3bfeb91c1c98711a1fc1fbb7b54e841f4d4398002e1eead",
-    "notes": "### v3.0.17 更新内容\n\n- 进一步精简每日挑战选关界面：移除顶部「上次」按钮，界面更简洁清爽。\n- 新增打完自动返回选关：单人完成或退出每日挑战返回主菜单时，自动重新打开每日挑战选关界面并刷新最新通关状态。\n- 新增页码记忆：按存档自动记住上次停留或游玩的关卡所在页，下次打开或打完返回时自动定位回该页。",
-    "releasePageUrl": "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.17"
-  },
-  "game": {
-    "shareUrl": "https://pan.quark.cn/s/2318c6815492",
-    "passcode": "",
-    "windowsShareUrl": "",
-    "windowsPasscode": "",
-    "androidShareUrl": "",
-    "androidPasscode": "",
-    "latestVersion": "0.36.0"
-  }
+    "schemaVersion":  1,
+    "updatedAt":  "2027-01-02T07:44:48Z",
+    "mod":  {
+                "version":  "3.0.18",
+                "shareUrl":  "https://pan.quark.cn/s/043e6b561ae5",
+                "passcode":  "",
+                "fileName":  "mod.quarkonlineupdate-v3.0.18.pmod",
+                "fileSize":  331745,
+                "sha256":  "7e62104883d3f0ca610d1199606e92fe7f2adf52fcb677cb0295a35a0e932be3",
+                "notes":  "### v3.0.18 更新内容\n\n- 优化游戏本体在线更新：改为直接从官方更新页与官网下载页解析官方夸克网盘分享链接，游戏本体更新发布后可第一时间拉取下载。",
+                "releasePageUrl":  "https://github.com/TheOneDH/pvz-hybrid-omnimod/releases/tag/v3.0.18"
+            },
+    "game":  {
+                 "shareUrl":  "https://pan.quark.cn/s/2318c6815492",
+                 "passcode":  "",
+                 "windowsShareUrl":  "",
+                 "windowsPasscode":  "",
+                 "androidShareUrl":  "",
+                 "androidPasscode":  "",
+                 "latestVersion":  "0.36.0"
+             }
 }
